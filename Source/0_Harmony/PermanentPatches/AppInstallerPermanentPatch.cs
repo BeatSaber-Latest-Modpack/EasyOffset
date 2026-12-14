@@ -14,6 +14,7 @@ namespace EasyOffset {
         [UsedImplicitly]
         // ReSharper disable once InconsistentNaming
         private static void Postfix(BeatSaberInit __instance) {
+            PluginConfig.XRSystemState = __instance.Container.TryResolve<IXRSystemState>();
             PluginConfig.VRPlatformHelper = __instance.Container.TryResolve<IVRPlatformHelper>();
         }
     }
